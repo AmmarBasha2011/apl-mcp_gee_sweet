@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة mcp_gee_sweet للغة APL
 
 مكتبة mcp_gee_sweet للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mcp_gee_sweet`.
